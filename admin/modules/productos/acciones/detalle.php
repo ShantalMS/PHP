@@ -1,7 +1,7 @@
 <?php
 include('../../../includes/auth.php');
 include('../../../includes/config.php');
-include('../../header.php');
+include('../header_mod.php');
 
 $id = $_GET['id'] ?? 0;
 $stmt = $pdo->prepare("SELECT * FROM productos WHERE id=?");
