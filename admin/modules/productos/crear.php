@@ -1,4 +1,8 @@
-<?php include('../../../includes/auth.php'); include('../../../includes/config.php'); include('../../header.php'); ?>
+<?php 
+include('../../../includes/auth.php'); 
+include('../../../includes/config.php'); 
+include('../header_mod.php'); 
+?>
 <body class="hold-transition sidebar-mini layout-fixed">
 <div class="wrapper">
   <?php include('../../navbar.php'); ?>
